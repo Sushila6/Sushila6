@@ -1,6 +1,5 @@
 <h1 align="center"> Hi 👋, I'm Sushila Abbigeri </h1>
-![Profile Views](https://komarev.com/ghpvc/?username=Sushila6&color=blue&style=flat-square)
-
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=Sushila6&color=0e75b6&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/> </p>
 
 
 * 🔭 I’m currently working on personal projects and exploring AI-powered applications.
